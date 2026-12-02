@@ -15,7 +15,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "PS"
-			(at 27.178 12.7 0)
+			(at 20.32 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26,7 +26,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 20.32 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -38,7 +38,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 20.32 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -50,7 +50,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 20.32 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -62,7 +62,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 20.32 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -74,7 +74,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 20.32 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -85,7 +85,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 20.32 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -96,7 +96,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 20.32 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -108,7 +108,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 20.32 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -377,7 +377,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "AC"
-			(at 23.622 16.256 0)
+			(at 26.67 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -388,9 +388,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 26.67 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -399,7 +400,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 26.67 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -411,7 +412,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 26.67 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -423,7 +424,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 26.67 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -435,10 +436,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 26.67 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -447,10 +447,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 26.67 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -459,7 +458,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 26.67 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -471,7 +470,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 26.67 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -998,7 +997,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "CB"
-			(at 4.572 4.064 0)
+			(at 5.08 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1009,9 +1008,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1020,7 +1020,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1032,7 +1032,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1044,7 +1044,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 5.08 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1056,10 +1056,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1068,10 +1067,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 5.08 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1080,7 +1078,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1092,7 +1090,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 5.08 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1228,7 +1226,18 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "BB"
-			(at -20.32 3.048 0)
+			(at 26.67 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 26.67 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1239,19 +1248,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 26.67 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1263,7 +1261,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 26.67 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1275,7 +1273,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 26.67 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1287,10 +1285,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 26.67 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1299,10 +1296,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 26.67 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1311,7 +1307,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 26.67 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1323,7 +1319,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 26.67 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1796,7 +1792,18 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "BB"
-			(at 0 3.048 0)
+			(at 6.35 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 6.35 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1807,19 +1814,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 6.35 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1831,7 +1827,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 6.35 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1843,7 +1839,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 6.35 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1855,10 +1851,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 6.35 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1867,10 +1862,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 6.35 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1879,7 +1873,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 6.35 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1891,7 +1885,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 6.35 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2020,7 +2014,18 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "BB"
-			(at -2.54 3.048 0)
+			(at 8.89 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 8.89 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2031,19 +2036,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 8.89 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2055,7 +2049,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 8.89 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2067,7 +2061,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 8.89 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2079,10 +2073,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 8.89 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2091,10 +2084,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 8.89 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2103,7 +2095,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 8.89 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2115,7 +2107,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 8.89 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2287,7 +2279,18 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "BB"
-			(at -5.08 3.048 0)
+			(at 11.43 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 11.43 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2298,19 +2301,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 11.43 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2322,7 +2314,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 11.43 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2334,7 +2326,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 11.43 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2346,10 +2338,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 11.43 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2358,10 +2349,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 11.43 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2370,7 +2360,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 11.43 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2382,7 +2372,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 11.43 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2597,7 +2587,18 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "BB"
-			(at -7.62 3.048 0)
+			(at 13.97 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 13.97 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2608,19 +2609,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 13.97 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2632,7 +2622,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 13.97 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2644,7 +2634,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 13.97 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2656,10 +2646,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 13.97 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2668,10 +2657,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 13.97 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2680,7 +2668,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 13.97 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2692,7 +2680,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 13.97 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2950,7 +2938,18 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "P"
-			(at 0.762 1.016 0)
+			(at 2.54 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 2.54 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2961,19 +2960,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 2.54 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2985,7 +2973,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 2.54 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2997,7 +2985,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 2.54 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3009,10 +2997,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 2.54 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3021,10 +3008,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 2.54 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3033,7 +3019,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 2.54 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3045,7 +3031,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 2.54 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3120,7 +3106,18 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "GND"
-			(at 5.588 3.302 0)
+			(at 5.08 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 5.08 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3131,19 +3128,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3155,7 +3141,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3167,7 +3153,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3179,10 +3165,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3191,10 +3176,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3203,7 +3187,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3215,7 +3199,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3324,27 +3308,30 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "K"
-			(at 6.35 6.35 0)
+			(at 10.16 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 10.16 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 10.16 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3352,10 +3339,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 10.16 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3363,10 +3351,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 10.16 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3374,32 +3363,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 10.16 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 10.16 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 10.16 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3407,10 +3397,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 10.16 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3418,6 +3409,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(symbol "Contactor-Nonpolar-SPST_0_1"
@@ -3738,7 +3730,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "DC"
-			(at 11.176 8.89 0)
+			(at 17.78 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3749,9 +3741,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 17.78 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3760,7 +3753,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 17.78 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3772,7 +3765,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 17.78 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3784,7 +3777,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 17.78 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3796,10 +3789,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 17.78 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3808,10 +3800,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 17.78 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3820,7 +3811,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 17.78 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3832,7 +3823,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 17.78 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4054,27 +4045,30 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 7.62 5.715 0)
+			(at 8.89 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 8.89 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 8.89 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4082,10 +4076,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 8.89 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4093,10 +4088,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 8.89 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4104,6 +4100,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(symbol "Deusch-Female-4Pin_0_1"
@@ -4293,18 +4290,18 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 16.256 1.27 0)
+			(at 15.24 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 15.24 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4312,10 +4309,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 15.24 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4323,10 +4321,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 15.24 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4334,16 +4333,19 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Description" "Deutsch Connector Male 4-Pin"
-			(at 30.988 -1.27 0)
+			(at 15.24 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(symbol "Deusch-Male-4Pin_0_1"
@@ -4502,7 +4504,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "Eth"
-			(at 6.35 7.112 0)
+			(at 7.62 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4513,9 +4515,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 7.62 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4524,7 +4527,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 7.62 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4536,7 +4539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 7.62 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4548,7 +4551,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 7.62 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4560,10 +4563,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 7.62 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4572,10 +4574,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 7.62 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4584,7 +4585,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 7.62 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4596,7 +4597,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 7.62 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5416,7 +5417,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "Camera"
-			(at 4.572 3.81 0)
+			(at 7.62 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5427,9 +5428,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 7.62 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5438,7 +5440,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 7.62 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5450,7 +5452,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 7.62 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5462,7 +5464,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 7.62 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5474,10 +5476,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 7.62 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5486,10 +5487,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 7.62 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5498,7 +5498,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 7.62 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5510,7 +5510,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 7.62 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5612,7 +5612,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 6.096 3.556 0)
+			(at 7.62 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5623,9 +5623,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 7.62 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5634,7 +5635,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 7.62 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5646,7 +5647,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 7.62 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5658,7 +5659,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 7.62 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5670,10 +5671,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 7.62 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5682,10 +5682,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 7.62 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5694,7 +5693,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 7.62 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5706,7 +5705,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 7.62 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6124,7 +6123,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "Orin"
-			(at 9.144 7.112 0)
+			(at 10.16 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6135,9 +6134,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 10.16 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6146,7 +6146,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 10.16 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6158,7 +6158,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 10.16 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6170,7 +6170,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 10.16 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6182,10 +6182,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 10.16 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6194,10 +6193,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 10.16 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6206,7 +6204,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 10.16 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6218,7 +6216,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 10.16 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6473,18 +6471,18 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 11.43 16.764 0)
+			(at 12.7 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 12.7 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6492,10 +6490,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 12.7 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6503,10 +6502,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 12.7 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6514,16 +6514,19 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Description" "Starlink Mini"
-			(at -3.556 11.684 0)
+			(at 12.7 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(symbol "Starlink_Mini_0_1"
@@ -6663,7 +6666,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "PC"
-			(at -15.24 9.144 0)
+			(at 25.4 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6674,7 +6677,7 @@
 			)
 		)
 		(property "Value" "Syslogic RPC/RML-A4AGX"
-			(at 29.718 2.032 0)
+			(at 25.4 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6685,7 +6688,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 25.4 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6697,7 +6700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 25.4 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6709,7 +6712,7 @@
 			)
 		)
 		(property "Description" "Syslogic RPC/RML-A4AGX rugged edge AI computer, NVIDIA Jetson AGX Orin"
-			(at 24.384 -16.51 0)
+			(at 25.4 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6721,10 +6724,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" "RPC/RMLA4AGX32-M202S1"
-			(at 30.226 -3.556 0)
+			(at 25.4 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6733,10 +6735,9 @@
 			)
 		)
 		(property "Manufacturer" "Syslogic AG"
-			(at 29.718 -0.508 0)
+			(at 25.4 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6745,7 +6746,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 25.4 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6757,7 +6758,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 25.4 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8143,7 +8144,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8154,9 +8155,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8165,7 +8167,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8177,7 +8179,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8189,7 +8191,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8201,10 +8203,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8213,10 +8214,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8225,7 +8225,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8237,7 +8237,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8424,7 +8424,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8435,9 +8435,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8446,7 +8447,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8458,7 +8459,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8470,7 +8471,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8482,10 +8483,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8494,10 +8494,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8506,7 +8505,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8518,7 +8517,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8711,7 +8710,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8722,9 +8721,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8733,7 +8733,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8745,7 +8745,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8757,7 +8757,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8769,10 +8769,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8781,10 +8780,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8793,7 +8791,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8805,7 +8803,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9026,7 +9024,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9037,9 +9035,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9048,7 +9047,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9060,7 +9059,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9072,7 +9071,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9084,10 +9083,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9096,10 +9094,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9108,7 +9105,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9120,7 +9117,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9313,7 +9310,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9324,9 +9321,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9335,7 +9333,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9347,7 +9345,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9359,7 +9357,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9371,10 +9369,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9383,10 +9380,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9395,7 +9391,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9407,7 +9403,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9600,7 +9596,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9611,9 +9607,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9622,7 +9619,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9634,7 +9631,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9646,7 +9643,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9658,10 +9655,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9670,10 +9666,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9682,7 +9677,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9694,7 +9689,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9881,7 +9876,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9892,9 +9887,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9903,7 +9899,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9915,7 +9911,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9927,7 +9923,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9939,10 +9935,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9951,10 +9946,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9963,7 +9957,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9975,7 +9969,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10164,7 +10158,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10175,9 +10169,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10186,7 +10181,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10198,7 +10193,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10210,7 +10205,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10222,10 +10217,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10234,10 +10228,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10246,7 +10239,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10258,7 +10251,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10450,7 +10443,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "T"
-			(at 19.558 23.622 0)
+			(at 19.05 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10461,9 +10454,10 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 19.05 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10472,7 +10466,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 19.05 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10484,7 +10478,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 19.05 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10496,7 +10490,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 19.05 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10508,10 +10502,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
+			(at 19.05 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10520,10 +10513,9 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 0 0 0)
+			(at 19.05 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10532,7 +10524,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 19.05 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10544,7 +10536,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 19.05 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11551,7 +11543,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "CAM"
-			(at -16.51 5.588 0)
+			(at 19.05 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11562,7 +11554,7 @@
 			)
 		)
 		(property "Value" "ZED X"
-			(at -16.51 -6.858 0)
+			(at 19.05 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11573,7 +11565,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 19.05 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11585,7 +11577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 19.05 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11597,7 +11589,7 @@
 			)
 		)
 		(property "Description" "Stereolabs ZED X stereo camera"
-			(at 21.59 -2.794 0)
+			(at 19.05 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11609,10 +11601,9 @@
 			)
 		)
 		(property "Manufacturer Part Number" "ZED-311110"
-			(at 21.59 1.016 0)
+			(at 19.05 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11621,10 +11612,9 @@
 			)
 		)
 		(property "Manufacturer" "Stereolabs"
-			(at 21.59 -0.762 0)
+			(at 19.05 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11633,7 +11623,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 19.05 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11645,7 +11635,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 19.05 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11830,7 +11820,7 @@
 	(symbol "7700-51551-S4X0100"
 		(extends "M12-X-Coded_Bulkhead")
 		(property "Reference" "Net"
-			(at 6.096 3.556 0)
+			(at 7.62 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11841,7 +11831,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 7.62 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11853,7 +11843,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 7.62 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11865,7 +11855,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 7.62 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11877,9 +11867,10 @@
 			)
 		)
 		(property "Description" "Ethernet Bulkhead Connector M12 Female X-Coded 8-Pin"
-			(at 5.588 -5.08 0)
+			(at 7.62 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11888,7 +11879,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" " 7700-51551-S4X0100"
-			(at 5.08 1.778 0)
+			(at 7.62 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11899,7 +11890,7 @@
 			)
 		)
 		(property "Manufacturer" "Murrelektronik"
-			(at 6.096 0 0)
+			(at 7.62 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11910,7 +11901,7 @@
 			)
 		)
 		(property "Supplier Part Number" " 7700-51551-S4X0100"
-			(at 4.826 -1.778 0)
+			(at 7.62 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11922,7 +11913,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 5.588 -3.302 0)
+			(at 7.62 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11938,7 +11929,7 @@
 	(symbol "C1F003WES"
 		(extends "Transformer")
 		(property "Reference" "T"
-			(at 27.178 17.018 0)
+			(at 19.05 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11949,7 +11940,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 19.05 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11961,7 +11952,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 19.05 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11973,7 +11964,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 19.05 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11985,9 +11976,10 @@
 			)
 		)
 		(property "Description" "Transformer 3kVA Single-Phase 120V-277V Selectable"
-			(at 26.416 2.032 0)
+			(at 19.05 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11996,7 +11988,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "C1F003WES"
-			(at 26.924 12.192 0)
+			(at 19.05 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12007,7 +11999,7 @@
 			)
 		)
 		(property "Manufacturer" "Hammond"
-			(at 27.178 14.224 0)
+			(at 19.05 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12018,7 +12010,7 @@
 			)
 		)
 		(property "Supplier Part Number" "C1F003WES"
-			(at 26.924 5.334 0)
+			(at 19.05 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12030,7 +12022,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 26.67 7.366 0)
+			(at 19.05 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12046,7 +12038,7 @@
 	(symbol "Contactor-DCNHE100NF12-T_"
 		(extends "Contactor-Nonpolar-SPST")
 		(property "Reference" "K"
-			(at 10.922 14.478 0)
+			(at 10.16 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12057,7 +12049,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 10.16 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12065,10 +12057,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 10.16 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12076,10 +12069,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 10.16 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12087,10 +12081,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Description" "Contactor - 12V Coil - 52A"
-			(at 9.144 4.572 0)
+			(at 10.16 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12102,7 +12097,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse"
-			(at 10.922 12.7 0)
+			(at 10.16 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12113,7 +12108,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "DCNHE100NF12-T "
-			(at 10.668 10.668 0)
+			(at 10.16 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12124,7 +12119,7 @@
 			)
 		)
 		(property "Supplier" "Mouser"
-			(at 10.922 8.89 0)
+			(at 10.16 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12136,7 +12131,7 @@
 			)
 		)
 		(property "Supplier Part Number" " 576-DCNHE100NF12-T "
-			(at 9.398 6.35 0)
+			(at 10.16 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12152,10 +12147,9 @@
 	(symbol "DC-DC-FIT0171_"
 		(extends "DC-DC")
 		(property "Reference" "DC"
-			(at 21.844 11.176 0)
+			(at 17.78 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12164,7 +12158,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 17.78 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12176,7 +12170,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 17.78 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12188,7 +12182,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 17.78 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12200,7 +12194,7 @@
 			)
 		)
 		(property "Description" "150W DC-DC Converter 24V 6A"
-			(at 22.352 -6.858 0)
+			(at 17.78 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12212,7 +12206,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "FIT0171 "
-			(at 21.844 8.128 0)
+			(at 17.78 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12223,7 +12217,7 @@
 			)
 		)
 		(property "Manufacturer" "DCRobot"
-			(at 22.098 5.842 0)
+			(at 17.78 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12234,7 +12228,7 @@
 			)
 		)
 		(property "Supplier Part Number" " 426-FIT0171 "
-			(at 21.59 0 0)
+			(at 17.78 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12246,7 +12240,7 @@
 			)
 		)
 		(property "Supplier" "Mouser"
-			(at 22.606 -1.778 0)
+			(at 17.78 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12262,18 +12256,18 @@
 	(symbol "Deusch-Female-4Pin-McMaster"
 		(extends "Deusch-Female-4Pin")
 		(property "Reference" "J"
-			(at 7.62 5.08 0)
+			(at 8.89 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 8.89 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12281,10 +12275,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 8.89 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12292,10 +12287,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 8.89 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12303,10 +12299,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Description" "Deusch Connector Female 4-Pole"
-			(at 6.858 3.302 0)
+			(at 8.89 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12318,29 +12315,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part Number" "7472N13"
-			(at 7.112 1.524 0)
+			(at 8.89 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12350,10 +12325,34 @@
 				(justify left)
 			)
 		)
-		(property "Supplier" "McMaster"
-			(at 7.112 -0.254 0)
+		(property "Manufacturer" ""
+			(at 8.89 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier Part Number" "7472N13"
+			(at 8.89 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "McMaster"
+			(at 8.89 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12366,7 +12365,7 @@
 	(symbol "FAZ-NA"
 		(extends "Breaker-1-Pole")
 		(property "Reference" "CB"
-			(at 4.572 4.064 0)
+			(at 5.08 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12377,7 +12376,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12389,7 +12388,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12401,7 +12400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12413,9 +12412,10 @@
 			)
 		)
 		(property "Description" "5A DIN Mounted Circuit Breaker"
-			(at 4.572 -8.128 0)
+			(at 5.08 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12424,7 +12424,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" " FAZ-B5-1-NA-SP"
-			(at 3.556 2.286 0)
+			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12435,7 +12435,7 @@
 			)
 		)
 		(property "Manufacturer" "Eaton"
-			(at 4.572 0.508 0)
+			(at 5.08 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12446,7 +12446,7 @@
 			)
 		)
 		(property "Supplier Part Number" " FAZ-B5-1-NA-SP"
-			(at 3.81 -2.54 0)
+			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12458,7 +12458,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 4.826 -4.572 0)
+			(at 5.08 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12474,10 +12474,9 @@
 	(symbol "KN-10J8"
 		(extends "BusBar-10")
 		(property "Reference" "BB"
-			(at 26.162 11.43 0)
+			(at 26.67 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12486,7 +12485,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 26.67 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12498,7 +12497,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 26.67 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12510,7 +12509,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 26.67 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12522,9 +12521,10 @@
 			)
 		)
 		(property "Description" "Terminal Block Jumper 10-Pole 41A"
-			(at 26.416 -2.032 0)
+			(at 26.67 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12533,7 +12533,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-10J8"
-			(at 26.416 6.604 0)
+			(at 26.67 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12544,7 +12544,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 26.162 9.144 0)
+			(at 26.67 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12555,7 +12555,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-10J8"
-			(at 26.67 0.508 0)
+			(at 26.67 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12567,7 +12567,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 26.416 2.794 0)
+			(at 26.67 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12583,10 +12583,9 @@
 	(symbol "KN-2J8"
 		(extends "BusBar-2")
 		(property "Reference" "BB"
-			(at 0 3.048 0)
+			(at 6.35 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12595,7 +12594,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 6.35 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12607,7 +12606,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 6.35 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12619,7 +12618,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 6.35 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12631,7 +12630,7 @@
 			)
 		)
 		(property "Description" "Terminal Block Jumper 2-Pole 41A"
-			(at 5.334 -3.556 0)
+			(at 6.35 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12643,7 +12642,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-2J8"
-			(at 5.842 7.366 0)
+			(at 6.35 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12654,7 +12653,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 5.588 9.398 0)
+			(at 6.35 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12665,7 +12664,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-2J8"
-			(at 5.588 3.556 0)
+			(at 6.35 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12677,7 +12676,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 5.588 2.032 0)
+			(at 6.35 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12693,10 +12692,9 @@
 	(symbol "KN-3J8"
 		(extends "BusBar-3")
 		(property "Reference" "BB"
-			(at 8.89 8.382 0)
+			(at 8.89 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12705,7 +12703,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 8.89 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12717,7 +12715,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 8.89 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12729,7 +12727,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 8.89 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12741,9 +12739,10 @@
 			)
 		)
 		(property "Description" "Terminal Block Jumper 3-Pole 41A"
-			(at 8.382 -2.286 0)
+			(at 8.89 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12752,7 +12751,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-3J8"
-			(at 8.636 3.81 0)
+			(at 8.89 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12763,7 +12762,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 8.636 6.096 0)
+			(at 8.89 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12774,7 +12773,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-3J8"
-			(at 8.382 -0.254 0)
+			(at 8.89 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12786,7 +12785,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 8.382 2.032 0)
+			(at 8.89 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12802,10 +12801,9 @@
 	(symbol "KN-4J8"
 		(extends "BusBar-4")
 		(property "Reference" "BB"
-			(at 11.684 6.096 0)
+			(at 11.43 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12814,7 +12812,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 11.43 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12826,7 +12824,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 11.43 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12838,7 +12836,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 11.43 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12850,7 +12848,7 @@
 			)
 		)
 		(property "Description" "Terminal Block Jumper 4-Pole 41A"
-			(at 11.176 -4.318 0)
+			(at 11.43 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12862,7 +12860,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-4J8"
-			(at 11.43 2.286 0)
+			(at 11.43 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12873,7 +12871,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 11.176 4.318 0)
+			(at 11.43 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12884,7 +12882,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-4J8"
-			(at 11.176 -0.254 0)
+			(at 11.43 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12896,7 +12894,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 11.176 -2.032 0)
+			(at 11.43 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12912,10 +12910,9 @@
 	(symbol "KN-5J8"
 		(extends "BusBar-5")
 		(property "Reference" "BB"
-			(at 12.192 8.128 0)
+			(at 13.97 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12924,7 +12921,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 13.97 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12936,7 +12933,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 13.97 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12948,7 +12945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 13.97 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -12960,9 +12957,10 @@
 			)
 		)
 		(property "Description" "Terminal Block Jumper 5-Pole 41A"
-			(at 11.938 -3.302 0)
+			(at 13.97 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12971,7 +12969,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-5J8"
-			(at 12.192 4.826 0)
+			(at 13.97 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12982,7 +12980,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 12.192 6.604 0)
+			(at 13.97 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12993,7 +12991,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-5J8"
-			(at 12.446 -1.016 0)
+			(at 13.97 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13005,7 +13003,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 11.938 1.016 0)
+			(at 13.97 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13021,7 +13019,7 @@
 	(symbol "KN-T8BLK"
 		(extends "TB-Black-2x1")
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13032,7 +13030,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13044,7 +13042,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13056,7 +13054,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13068,9 +13066,10 @@
 			)
 		)
 		(property "Description" "Terminal Block DIN Mount Black 50A"
-			(at 4.064 -3.048 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13079,7 +13078,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-T8BLK-20"
-			(at 4.064 2.794 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13090,7 +13089,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 4.064 4.572 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13101,7 +13100,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-T8BLK-20"
-			(at 4.064 -1.016 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13113,7 +13112,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 4.318 1.016 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13129,7 +13128,7 @@
 	(symbol "KN-T8BRN"
 		(extends "TB-Brown-2x1")
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13140,7 +13139,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13152,7 +13151,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13164,7 +13163,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13176,9 +13175,10 @@
 			)
 		)
 		(property "Description" "Terminal Block DIN Mount Brown 50A"
-			(at 4.318 -3.302 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13187,7 +13187,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-T8BRN-20"
-			(at 4.064 4.572 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13198,7 +13198,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 4.064 2.54 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13209,7 +13209,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-T8BRN-20"
-			(at 4.572 0.508 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13221,7 +13221,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 4.318 -1.27 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13237,7 +13237,7 @@
 	(symbol "KN-T8ORG"
 		(extends "TB-Orange-2x1")
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13248,7 +13248,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13260,7 +13260,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13272,7 +13272,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13284,9 +13284,10 @@
 			)
 		)
 		(property "Description" "Terminal Block DIN Mount Orange 50A"
-			(at 3.81 -2.54 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13295,7 +13296,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-T8ORG-20"
-			(at 4.064 4.572 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13306,7 +13307,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 4.318 2.54 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13317,7 +13318,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-T8ORG-20"
-			(at 3.81 1.016 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13329,7 +13330,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 3.81 -0.762 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13345,7 +13346,7 @@
 	(symbol "KN-T8RED"
 		(extends "TB-Red-2x1")
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13356,7 +13357,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13368,7 +13369,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13380,7 +13381,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13392,9 +13393,10 @@
 			)
 		)
 		(property "Description" "Terminal Block DIN Mount Red 50A"
-			(at 4.318 -4.064 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13403,7 +13405,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-T8RED-20"
-			(at 4.064 4.572 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13414,7 +13416,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 4.318 2.794 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13425,7 +13427,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-T8RED-20"
-			(at 4.064 0.508 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13437,7 +13439,7 @@
 			)
 		)
 		(property "Supplier" "AutomaitonDirect"
-			(at 4.318 -2.032 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13453,7 +13455,7 @@
 	(symbol "KN-T8WHT"
 		(extends "TB-White-2x1")
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13464,7 +13466,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13476,7 +13478,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13488,7 +13490,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13500,9 +13502,10 @@
 			)
 		)
 		(property "Description" "Terminal Block DIN Mount White 50A"
-			(at 4.826 -4.064 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13511,7 +13514,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-T8WHT-20"
-			(at 4.318 4.572 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13522,7 +13525,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 4.318 3.048 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13533,7 +13536,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-T8WHT-20"
-			(at 4.318 -0.508 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13545,7 +13548,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 4.572 -2.286 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13561,7 +13564,7 @@
 	(symbol "KN-T8YEL"
 		(extends "TB-Yellow-2x1")
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13572,7 +13575,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13584,7 +13587,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13596,7 +13599,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13608,9 +13611,10 @@
 			)
 		)
 		(property "Description" "Terminal Block DIN Mount Yellow 50A"
-			(at 4.064 -2.54 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13619,7 +13623,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KN-T8YEL-20"
-			(at 4.318 4.572 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13630,7 +13634,7 @@
 			)
 		)
 		(property "Manufacturer" "Konnect-It"
-			(at 4.318 2.794 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13641,7 +13645,7 @@
 			)
 		)
 		(property "Supplier Part Number" "KN-T8YEL-20"
-			(at 4.318 1.016 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13653,7 +13657,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 4.318 -0.762 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13669,7 +13673,7 @@
 	(symbol "PSR-24-960-3"
 		(extends "AC-DC-3P")
 		(property "Reference" "PS"
-			(at 27.178 12.7 0)
+			(at 20.32 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13680,7 +13684,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 20.32 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13692,7 +13696,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 20.32 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13704,7 +13708,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 20.32 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13716,9 +13720,10 @@
 			)
 		)
 		(property "Description" "480VAC - 24VDC 1000W Power Supply"
-			(at 27.178 6.35 0)
+			(at 20.32 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13727,7 +13732,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" " PSR-24-960-3"
-			(at 26.162 10.668 0)
+			(at 20.32 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13738,7 +13743,7 @@
 			)
 		)
 		(property "Manufacturer" "Rhino"
-			(at 27.178 8.636 0)
+			(at 20.32 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13749,7 +13754,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 20.32 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13761,7 +13766,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 20.32 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13777,7 +13782,7 @@
 	(symbol "PSRP-15-DC24-150"
 		(extends "DC-DC")
 		(property "Reference" "DC"
-			(at 17.526 11.938 0)
+			(at 17.78 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13788,7 +13793,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 17.78 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13800,7 +13805,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 17.78 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13812,7 +13817,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 17.78 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13824,7 +13829,7 @@
 			)
 		)
 		(property "Description" "36VDC to 15VDC Converter"
-			(at 17.526 5.842 0)
+			(at 17.78 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13836,7 +13841,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" " PSRP-15-DC24-150"
-			(at 16.51 9.906 0)
+			(at 17.78 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13847,7 +13852,7 @@
 			)
 		)
 		(property "Manufacturer" "Rhino"
-			(at 17.526 7.874 0)
+			(at 17.78 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13858,7 +13863,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 0 0 0)
+			(at 17.78 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13870,7 +13875,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 0 0 0)
+			(at 17.78 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13886,7 +13891,7 @@
 	(symbol "SE3-SW5UG-T"
 		(extends "Ethernet-Switch-5-Port")
 		(property "Reference" "Eth"
-			(at 8.382 -2.286 0)
+			(at 7.62 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13897,7 +13902,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 7.62 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13909,7 +13914,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 7.62 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13921,7 +13926,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 7.62 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13933,9 +13938,10 @@
 			)
 		)
 		(property "Description" "Unmanaged 5-Port Industrial Ethernet Switch"
-			(at 8.382 -13.716 0)
+			(at 7.62 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13944,7 +13950,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" " SE3-SW5UG-T"
-			(at 7.62 -4.572 0)
+			(at 7.62 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13955,7 +13961,7 @@
 			)
 		)
 		(property "Manufacturer" "Stride"
-			(at 8.636 -6.858 0)
+			(at 7.62 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13966,7 +13972,7 @@
 			)
 		)
 		(property "Supplier Part Number" " SE3-SW5UG-T"
-			(at 7.62 -9.144 0)
+			(at 7.62 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13978,7 +13984,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 8.382 -11.176 0)
+			(at 7.62 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13994,7 +14000,7 @@
 	(symbol "SlimLine"
 		(extends "Air_Con_Unit")
 		(property "Reference" "AC"
-			(at 24.13 8.128 0)
+			(at 26.67 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14005,7 +14011,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 26.67 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -14017,7 +14023,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 26.67 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -14029,7 +14035,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 26.67 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -14041,9 +14047,10 @@
 			)
 		)
 		(property "Description" "Seifert SlimLine air conditioner, 1130 BTU/H, R-134a or R-513a, 115 VAC operating voltage"
-			(at 24.892 0 0)
+			(at 26.67 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14052,7 +14059,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KG 4269"
-			(at 24.13 6.096 0)
+			(at 26.67 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14063,7 +14070,7 @@
 			)
 		)
 		(property "Manufacturer" "Siefert"
-			(at 24.13 4.318 0)
+			(at 26.67 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14074,7 +14081,7 @@
 			)
 		)
 		(property "Supplier Part Number" "42691001"
-			(at 24.13 2.286 0)
+			(at 26.67 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -14086,7 +14093,7 @@
 			)
 		)
 		(property "Supplier" "AutomationDirect"
-			(at 24.384 -2.286 0)
+			(at 26.67 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -14102,10 +14109,9 @@
 	(symbol "WAGO-281-901"
 		(extends "TB-Gray-2x1")
 		(property "Reference" "TB"
-			(at 4.064 6.35 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14114,7 +14120,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 0 0 0)
+			(at 5.08 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -14126,7 +14132,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0 0 0)
+			(at 5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -14138,7 +14144,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 5.08 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -14150,7 +14156,7 @@
 			)
 		)
 		(property "Description" "Terminal Block DIN Mount Push-In Gray"
-			(at 4.318 -3.302 0)
+			(at 5.08 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -14162,7 +14168,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "281-901"
-			(at 4.064 4.318 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14173,7 +14179,7 @@
 			)
 		)
 		(property "Manufacturer" "WAGO"
-			(at 4.064 2.286 0)
+			(at 5.08 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14184,7 +14190,7 @@
 			)
 		)
 		(property "Supplier Part Number" "9473T24"
-			(at 4.318 -1.524 0)
+			(at 5.08 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -14196,7 +14202,7 @@
 			)
 		)
 		(property "Supplier" "McMaster"
-			(at 4.318 0 0)
+			(at 5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
